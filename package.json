@@ -1,0 +1,39 @@
+{
+  "name": "@c9up/tailwind",
+  "version": "0.1.0",
+  "description": "Tailwind CSS integration for Ream",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "import": "./src/index.ts",
+      "types": "./src/index.ts"
+    },
+    "./configure": {
+      "import": "./src/configure.ts",
+      "types": "./src/configure.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "lint": "biome check src/",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "@c9up/ream": "workspace:*",
+    "tailwindcss": ">=3.0.0",
+    "autoprefixer": ">=10.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@c9up/ream": {
+      "optional": true
+    },
+    "tailwindcss": {
+      "optional": false
+    },
+    "autoprefixer": {
+      "optional": false
+    }
+  }
+}
